@@ -17,6 +17,4 @@ My interests lie at the intersection of software development, artificial intelli
 | **[DressCode](https://github.com/iklimozbey/ctis487)** | A smart wardrobe application with weather-aware outfit suggestions, wardrobe analytics and clothing management. | `Kotlin` `Android` `Room` `Retrofit` |
 | **[Monitoring System](https://github.com/iklimozbey/monitoring-system)** | An infrastructure monitoring platform with automated incident detection, device availability tracking and role-based access control. | `Python` `FastAPI` `PostgreSQL` `Docker` |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/iklimozbey/iklimozbey/main/orangeCat.svg?sanitize=true" width="100%" />
-</p>
+<img src="https://raw.githubusercontent.com/iklimozbey/iklimozbey/main/orangeCat.svg" width="100%">
