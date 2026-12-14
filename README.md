@@ -18,5 +18,5 @@ My interests lie at the intersection of software development, artificial intelli
 | **[Monitoring System](https://github.com/iklimozbey/monitoring-system)** | An infrastructure monitoring platform with automated incident detection, device availability tracking and role-based access control. | `Python` `FastAPI` `PostgreSQL` `Docker` |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iklimozbey/iklimozbey/main/orangeCat.svg" alt="Running Orange Cat" width="100%" />
+  <img src="https://raw.githubusercontent.com/iklimozbey/iklimozbey/main/orangeCat.svg?sanitize=true" width="100%" />
 </p>
