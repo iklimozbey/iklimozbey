@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 70">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="70" viewBox="0 0 800 70">
   <line x1="0" y1="64" x2="800" y2="64" stroke="#39d353" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="6 6"/>
   <g>
     <animateTransform attributeName="transform" type="translate" values="0 0; 716 0; 0 0" keyTimes="0; 0.5; 1" dur="12s" repeatCount="indefinite"/>
